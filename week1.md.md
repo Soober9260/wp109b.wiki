@@ -1,6 +1,2 @@
-<!DOCTYPE html>
-<html>
-    <body>
-        <li><a href="https://github.com/Soober9260/wp109b/wiki/Home/_edit">first week</li></a>
-     </body>
-</html>
+#網頁設計課程筆記
+* [第一週](week1.md)
