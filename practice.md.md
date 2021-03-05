@@ -1,1 +1,12 @@
-<h1>標題 h1~h6依次縮小<h1>
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>practice</title>
+    </head>
+    <body>
+        <h1>這是標題</hi>
+        <h6>這也是標題</h6>
+    </body>
+</html>
+```
