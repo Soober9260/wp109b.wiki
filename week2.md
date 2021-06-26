@@ -97,7 +97,15 @@
 ```
 
 ## 資料來源
-
+<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p><a href="https://www.chunkbase.com/apps/seed-map#-847136931587184876">Seed Map</a></p>
+<a href="https://minecraft-zh.gamepedia.com/Minecraft_Wiki?variant=zh-tw">Minecraft Wiki</a>
+</body>
+</html>
 
 
 
