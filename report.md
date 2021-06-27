@@ -1,4 +1,4 @@
-### 來源
+### 參考資料
 https://zhuanlan.zhihu.com/p/25650026
 ### 玩家出拳
 ```html
