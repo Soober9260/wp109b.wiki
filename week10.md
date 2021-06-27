@@ -20,4 +20,9 @@ function letTest()
 console.log(x); => 1
 ```
 ## 來源
-<a href"https://www.w3schools.com/?fbclid=IwAR2XhqJlWGM3mkNzsbMLAVNrRBne1_BNk3qK1UOUTKCY7sp59AN1GvuoE3M">W3school</a>
+<!DOCTYPE html>
+<html>
+<body>
+<br/><a href="https://www.w3schools.com">W3Schools</a>
+</body>
+</html>
