@@ -31,3 +31,11 @@ window.location.assign() : 指的是轉到另一個地方去(可指定網址)
 ```
 ### 資料來源
 
+<!DOCTYPE html>
+<html>
+<body>
+<br/><a href="https://www.w3schools.com/js/js_window.asp">JavaScript Window</a>
+<br/><a href="https://www.w3schools.com/js/js_window_screen.asp">JavaScript Window Screen</a>
+<br/><a href="https://www.w3schools.com/js/js_window_location.asp">JavaScript Window Location</a>
+</body>
+</html>
